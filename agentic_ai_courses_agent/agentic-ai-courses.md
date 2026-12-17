@@ -12,6 +12,10 @@
 
 The ranking now also weighs how close each course is to **agentic analytics**: agents that query and analyse business data and support decisions. It also weighs how well each course fills the gaps above. Because of this, Cornell moved from 6 to 2 and IIT Kharagpur from 2 to 6.
 
+**Second ranking (2 Dec 2026):** a separate [AI orchestration ranking](#ai-orchestration-ranking-2-dec-2026), with its scoring method, follows the summary table. The summary table keeps the main ranking.
+
+**Worth it? (2 Dec 2026):** [outcomes and 3-year ROI](#what-learning-agentic-ai-is-worth-outcomes-and-3-year-roi-2-dec-2026) for the free plan, the Udacity combo, BITS Pilani and IIT Kharagpur.
+
 **EUR conversions** use the ECB euro reference rates of 27 Nov 2026: 1 EUR = 1.0957 USD = 0.83504 GBP = 101.904 INR ([ECB daily rates](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml)). Converted amounts are rounded to the nearest euro. Unless a field says otherwise, no page states whether Dutch VAT applies.
 
 **Time-zone rules used:** India (IST, UTC+5:30) has no daylight saving time. The US (ET) and Europe change clocks on different dates. For about three weeks in March and one week around late October/early November, US Eastern times arrive in the Netherlands one hour earlier than usual.
@@ -35,26 +39,29 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 | 6 | Executive Post Graduate Certificate in Generative AI & Agentic AI | IIT Kharagpur (Dept. of CSE) with upGrad | ≈ €2,051 incl. taxes (from 1 Dec 2026; was ≈ €2,002) | PASS: Saturdays 10:00–13:00 (timezone Not stated), recorded | 3 h live (self-study Not stated) | Advanced (builder) | IIT Kharagpur Executive PG Certificate + executive alumni status |
 | 7 | AI and Agentic AI Engineering Certificate Program | Johns Hopkins University (with Great Learning) | ≈ €3,194 | PASS: recordings provided; live attendance recommended, not required | 8–10 | Advanced (engineering) | JHU certificate of completion |
 | 8 | Agentic AI Program | Stanford University (Stanford Online / School of Engineering) | ≈ €1,506 + ≈ €91 compute (estimate stated by provider, per review) | PASS: on-demand; 2 optional live sessions | Not stated (≈30 h total, per review) | Advanced | Stanford SoE Certificate of Completion |
-| 9 | Agentic AI (Andrew Ng) | DeepLearning.AI | Free to audit; certificate with Pro ≈ €23–27/month | PASS: self-paced | Not stated (9 h 55 min total) | Intermediate | Certificate of completion (Pro) |
-| 10 | IBM RAG and Agentic AI Professional Certificate | IBM on Coursera | Coursera Plus/subscription (NL price Not stated) | PASS: self-paced | 3 (stated); course cards total ≈103 h | Advanced | IBM Professional Certificate |
-| 11 | NVIDIA-Certified Professional: Agentic AI (NCP-AAI) | NVIDIA | ≈ €183 exam (+ optional prep €27–456) | PASS: no live sessions; remote-proctored exam | Not applicable (exam) | Professional (intermediate) | Industry certification, valid 2 years |
-| 12 | Building & Evaluating Agentic AI Systems | Analytics Vidhya | ≈ €589 (last cohort; tax Not stated) | PASS: Sat/Sun 15:30–18:00 CET / 16:30–19:00 CEST | 5 + 1 optional | Intermediate | Certificate of achievement |
-| 13 | Building AI Agents and Agentic Workflows Specialization | IBM on Coursera | Coursera Plus/subscription (NL price Not stated) | PASS: self-paced | 10 | Intermediate | Specialization certificate |
-| 14 | LangChain Academy courses + LangChain Certified Agent Engineer (LCAE) | LangChain | Free (courses); LCAE exam price Not stated | PASS: self-paced | Not stated (Intro to LangGraph: 6 h video) | Intermediate | LCAE certification (paid exam) |
-| 15 | AI Agents Course | Hugging Face | Free | PASS: self-paced | 3–4 | Beginner → advanced | Free certificate of completion |
-| 16 | Agentic AI Coding: From Specification to Deployment | IISc Bengaluru (CCE) | ≈ €289 incl. GST | PASS: Sat & Sun 10:30–12:00 (timezone Not stated) | Not stated | Not stated | IISc course completion certificate |
-| 17 | Professional Certificate Programme in Agentic AI and Applications | IITM Pravartak (IIT Madras) with Emeritus | ≈ €1,374 + GST (≈ €1,621 incl. GST) | PASS: weekend live sessions; weekday masterclasses (times Not stated) | 8–10 | Beginner-friendly | IITM Pravartak certificate + 3 IBM certificates |
-| 18 | 5-Day AI Agents Intensive (self-paced guide) | Google & Kaggle | Free | PASS: self-paced | Not stated | Not stated | Badge only during the live run (closed) |
-| 19 | AI Agents for Beginners | Microsoft | Free | PASS: self-paced | Not stated | Beginner | None stated |
-| 20 | AI Agent Developer Specialization | Vanderbilt University on Coursera | Coursera Plus/subscription (NL price Not stated) | PASS: self-paced | 10 | Beginner | Specialization certificate |
-| 21 | Oxford Generative and Agentic AI Programme | University of Oxford, Saïd Business School | ≈ €1,796 or ≈ €2,096 (sources conflict) | PASS: weekly modules, no live times stated | 6–8 | Strategy | Oxford Saïd certificate (type Not stated) |
-| 22 | Agentic AI Strategies and Applications | Indiana University, Kelley School of Business | ≈ €2,327 | PASS (borderline): Tue/Thu 18:00–19:30 CET and CEST; 17:00–18:30 in clock-change weeks | 3 | Strategy, no-code | Certificate of completion + badge |
-| 23 | Certificate in Agentic AI Solutions for Managers | Georgetown University SCS | ≈ €2,733 + ChatGPT ≈ €18/month | PASS: recording accepted in place of the weekly Zoom class | Not stated (32 contact hours) | Strategy (managers) | Noncredit certificate, 3.2 CEUs |
-| 24 | Executive Certificate in Generative AI for Management Leaders | IIM Tiruchirappalli | ≈ €1,472 + 18% GST (≈ €1,737) | PASS: Sundays 10:00–13:15 CET / 11:00–14:15 CEST | 2–3 + ≈3 h live | Strategy, low/no-code | IIM Trichy certificate of completion |
-| 25 | Executive Programme in Product Innovation with AI & Agentic AI | IIM Kozhikode with Emeritus | ≈ €1,521 + taxes | PASS: pre-recorded lectures; 4 live masterclasses (times Not stated) | 4–5 | Strategy (product), no-code | IIM Kozhikode certificate |
-| 26 | Implementing Agentic AI: Building Your Organizational Playbook | MIT Sloan School of Management (with GetSmarter) | ≈ €1,734 | PASS: self-paced, weekly releases | 4–5 | Strategy | MIT Sloan certificate, 1.0 EEU |
+| 9 | Udacity combo: Agentic AI (nd900) + Agentic AI Engineer with LangChain and LangGraph (nd901) + AI Engineering with Claude (nd7426) | Udacity (part of Accenture) | ≈ €774 (4-month bundle, $212/month × 4; VAT Not stated) + own API ≈ €100. India price: ≈ €195 (₹4,959/month × 4) | PASS: self-paced | ≈ 7 (117 h over 4 months; provider states total hours only) | Intermediate (builder) | 3 Udacity Nanodegree certificates |
+| 10 | Agentic AI (Andrew Ng) | DeepLearning.AI | Free to audit; certificate with Pro ≈ €23–27/month | PASS: self-paced | Not stated (9 h 55 min total) | Intermediate | Certificate of completion (Pro) |
+| 11 | IBM RAG and Agentic AI Professional Certificate | IBM on Coursera | Coursera Plus/subscription (NL price Not stated) | PASS: self-paced | 3 (stated); course cards total ≈103 h | Advanced | IBM Professional Certificate |
+| 12 | NVIDIA-Certified Professional: Agentic AI (NCP-AAI) | NVIDIA | ≈ €183 exam (+ optional prep €27–456) | PASS: no live sessions; remote-proctored exam | Not applicable (exam) | Professional (intermediate) | Industry certification, valid 2 years |
+| 13 | Building & Evaluating Agentic AI Systems | Analytics Vidhya | ≈ €589 (last cohort; tax Not stated) | PASS: Sat/Sun 15:30–18:00 CET / 16:30–19:00 CEST | 5 + 1 optional | Intermediate | Certificate of achievement |
+| 14 | Building AI Agents and Agentic Workflows Specialization | IBM on Coursera | Coursera Plus/subscription (NL price Not stated) | PASS: self-paced | 10 | Intermediate | Specialization certificate |
+| 15 | LangChain Academy courses + LangChain Certified Agent Engineer (LCAE) | LangChain | Free (courses); LCAE exam price Not stated | PASS: self-paced | Not stated (Intro to LangGraph: 6 h video) | Intermediate | LCAE certification (paid exam) |
+| 16 | AI Agents Course | Hugging Face | Free | PASS: self-paced | 3–4 | Beginner → advanced | Free certificate of completion |
+| 17 | Agentic AI Coding: From Specification to Deployment | IISc Bengaluru (CCE) | ≈ €289 incl. GST | PASS: Sat & Sun 10:30–12:00 (timezone Not stated) | Not stated | Not stated | IISc course completion certificate |
+| 18 | Professional Certificate Programme in Agentic AI and Applications | IITM Pravartak (IIT Madras) with Emeritus | ≈ €1,374 + GST (≈ €1,621 incl. GST) | PASS: weekend live sessions; weekday masterclasses (times Not stated) | 8–10 | Beginner-friendly | IITM Pravartak certificate + 3 IBM certificates |
+| 19 | 5-Day AI Agents Intensive (self-paced guide) | Google & Kaggle | Free | PASS: self-paced | Not stated | Not stated | Badge only during the live run (closed) |
+| 20 | AI Agents for Beginners | Microsoft | Free | PASS: self-paced | Not stated | Beginner | None stated |
+| 21 | AI Agent Developer Specialization | Vanderbilt University on Coursera | Coursera Plus/subscription (NL price Not stated) | PASS: self-paced | 10 | Beginner | Specialization certificate |
+| 22 | Oxford Generative and Agentic AI Programme | University of Oxford, Saïd Business School | ≈ €1,796 or ≈ €2,096 (sources conflict) | PASS: weekly modules, no live times stated | 6–8 | Strategy | Oxford Saïd certificate (type Not stated) |
+| 23 | Agentic AI Strategies and Applications | Indiana University, Kelley School of Business | ≈ €2,327 | PASS (borderline): Tue/Thu 18:00–19:30 CET and CEST; 17:00–18:30 in clock-change weeks | 3 | Strategy, no-code | Certificate of completion + badge |
+| 24 | Certificate in Agentic AI Solutions for Managers | Georgetown University SCS | ≈ €2,733 + ChatGPT ≈ €18/month | PASS: recording accepted in place of the weekly Zoom class | Not stated (32 contact hours) | Strategy (managers) | Noncredit certificate, 3.2 CEUs |
+| 25 | Executive Certificate in Generative AI for Management Leaders | IIM Tiruchirappalli | ≈ €1,472 + 18% GST (≈ €1,737) | PASS: Sundays 10:00–13:15 CET / 11:00–14:15 CEST | 2–3 + ≈3 h live | Strategy, low/no-code | IIM Trichy certificate of completion |
+| 26 | Executive Programme in Product Innovation with AI & Agentic AI | IIM Kozhikode with Emeritus | ≈ €1,521 + taxes | PASS: pre-recorded lectures; 4 live masterclasses (times Not stated) | 4–5 | Strategy (product), no-code | IIM Kozhikode certificate |
+| 27 | Implementing Agentic AI: Building Your Organizational Playbook | MIT Sloan School of Management (with GetSmarter) | ≈ €1,734 | PASS: self-paced, weekly releases | 4–5 | Strategy | MIT Sloan certificate, 1.0 EEU |
 
-**How the ranking works:** ranks 1–8 are graded builder programmes from universities. Ranks 9–15 are strong hands-on courses with lighter credentials (or, for NVIDIA, a credential without teaching). Ranks 16–20 have narrower scope, closed cohorts or beginner level. Ranks 21–26 are strategy courses that serve only goal 3.
+**How the ranking works:** ranks 1–8 are graded builder programmes from universities. Ranks 9–16 are strong hands-on courses with lighter credentials (the Udacity combo, or for NVIDIA a credential without teaching). Ranks 17–21 have narrower scope, closed cohorts or beginner level. Ranks 22–27 are strategy courses that serve only goal 3.
+
+**Why the Udacity combo ranks ninth (added 3 Dec 2026):** it is ranked as one entry, three Nanodegrees taken in one 4-month bundle. Together they give the most reviewed hands-on projects in this file (11), with text-to-SQL database agents, LangGraph with human-in-the-loop, and production-style agent harnesses on Claude with evaluation, observability and guardrails. It ranks below the university programmes because its credential is a Udacity certificate and it has no deployment module.
 
 **Graduate credit:** no shortlisted course earns credit toward a Master's degree. The US graduate-credit options that were screened (CMU Online graduate certificates, Stanford CS193T, Georgia Tech) all failed or could not be verified on schedule. They are listed under Excluded.
 
@@ -65,6 +72,164 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 **Why IIT Kharagpur dropped to sixth:** its engineering depth is real. But a large share of the 32 weeks goes to fine-tuning and vision-language models, which are of little use for analytics work. Its live sessions are probably at 05:30 CET (if the times are IST), so you would mostly use the recordings.
 
 **Outside the ranking:** the JHU Certificate Program in Agentic AI (see Excluded) is the closest match on content: its case studies include text-to-SQL with human approval, decision-support agents and executive reporting. It stays excluded until JHU confirms its live session times or recordings. If it passes, it would rank around 2–3.
+
+---
+
+## AI orchestration ranking (2 Dec 2026)
+
+A second ranking of the same 27 courses (the Udacity combo counts as one), for one goal: becoming an **AI orchestration** practitioner. That means the person who designs, builds and runs multi-step, multi-agent workflows in production, and who sits between business stakeholders and the engineering. The main ranking above is unchanged; use this one when the target role is orchestration rather than agentic analytics. It uses only the facts in the detailed profiles below; no pages were re-read for it.
+
+### Scoring method
+
+Each course is judged on its published curriculum, tools and projects against four weighted criteria:
+
+| Weight | Criterion | What counts |
+|---|---|---|
+| 40% | **Orchestration core** | Agent loop and control flow, state, multi-agent coordination, human-in-the-loop and approval gates, MCP/A2A, and orchestration frameworks (LangGraph, CrewAI, AutoGen/Agent Framework) |
+| 30% | **Production operations** | Observability and tracing, evaluation, guardrails and security, cost control, deployment and CI/CD |
+| 15% | **Hands-on proof** | Graded projects and a capstone that ends in a working orchestrated system |
+| 15% | **Workflow design and governance** | Mapping a business process to agent steps, approvals, audit trails, governance |
+
+Rules applied:
+- Ranks are a judgement against these weights, not an arithmetic total. Close calls are broken by depth (dedicated modules beat a mention) and then by breadth of frameworks taught.
+- A course whose module list is not public (JHU, Stanford, Google/Kaggle) is placed below every course with a verifiable curriculum, whatever its brand.
+- Schedule fit, fee and credential strength are **not** weighted here; all 26 already passed the schedule screen. Check those in the summary table.
+- Strategy-only and no-code courses can score only on the design-and-governance criterion, so they sit at the bottom.
+
+### Ranking
+
+| Rank | Main rank | Course | Why it lands here |
+|---|---|---|---|
+| 1 | 4 | IITM Pravartak: Agentic AI and RAG Engineering | Most complete orchestration syllabus: raw agent loop, LangGraph workflows, human-in-the-loop, four multi-agent modules, building an MCP server, observability, evaluation in production, cost engineering, CI/CD. Downsides: 10–12 h/week and no published start date. |
+| 2 | 5 | Carnegie Mellon: Agentic AI Program | Widest framework coverage (LangGraph, CrewAI, AutoGen/Agent Framework, MCP and A2A) with tracing (LangSmith, Langfuse, OpenTelemetry), LLM-as-judge and audit trails. Only 7 weeks; deployment is a written production plan, not a module. |
+| 3 | 1 | BITS Pilani: Generative & Agentic AI | Orchestration, multi-agent, MCP, approval gates and audit logging, plus dedicated evaluation (Langfuse) and deployment-and-operations modules with cost controls. Orchestration is one module of seven, so it ranks just below the two above. |
+| 4 | 9 | Udacity combo: Agentic AI + LangGraph + Claude | Covers the whole orchestration core across three programmes: workflow patterns and multi-agent design (nd900); LangGraph state, human-in-the-loop and observability (nd901); and the Claude agent harness, MCP governance with an audited agent loop, evals and deterministic guardrails (nd7426). 11 reviewed projects. Ranks below BITS because it has no deployment or cost-control module. |
+| 5 | 3 | IIT Delhi: Agentic AI | The only course with a module named "Agentic Workflows, Automation and Decision Orchestration", plus a multi-agent module and MCP tool contracts. Lighter on observability; tool list mixes in KNIME and Orange. |
+| 6 | 15 | LangChain Academy (free) + LCAE exam | Teaches the main orchestration framework in depth: state, human-in-the-loop, sub-graphs, map-reduce, long-term memory, deployment and production monitoring. Single framework, but free. |
+| 7 | 11 | IBM RAG and Agentic AI (Coursera) | Compares four frameworks side by side (LangGraph, CrewAI, AutoGen, BeeAI) and covers MCP. Evaluation and deployment are weak. |
+| 8 | 6 | IIT Kharagpur | Multi-agent project and a strong deployment module, but agents get about 6 of 32 weeks. |
+| 9 | 18 | IITM Pravartak: Agentic AI and Applications | Same topic list as rank 1 (orchestration, MCP, guardrails, deployment), at beginner pace. |
+| 10 | 2 | Cornell: Agentic AI Architecture | Orchestrator–worker designs, handoffs, MCP and governance. Strong for agentic analytics, but evaluation and operations are light for this role. |
+| 11 | 20 | Microsoft: AI Agents for Beginners (free) | Free and broad: multi-agent, MCP/A2A, production, scalable deployment, security. No evaluation lesson. |
+| 12 | 12 | NVIDIA NCP-AAI (exam) | Exam domains match the role closely (architecture, deployment, run and monitor, human oversight), but it teaches nothing. Best used as the credential on top of a course above. |
+| 13 | 14 | IBM Building AI Agents (Coursera) | A subset of rank 7, with no evaluation or deployment. |
+| 14 | 10 | DeepLearning.AI: Agentic AI | Good on patterns (planning, multi-agent, evals); short and framework-free. |
+| 15 | 13 | Analytics Vidhya | LangGraph, evals and tracing; no deployment; next cohort Not stated. |
+| 16 | 7 | JHU: AI and Agentic AI Engineering | Builder track, but module list Not stated, so it can't be scored. |
+| 17 | 8 | Stanford: Agentic AI Program | Module list Not stated. |
+| 18 | 16 | Hugging Face: AI Agents Course (free) | Includes LangGraph among frameworks; no multi-agent or production content stated. |
+| 19 | 27 | MIT Sloan: Implementing Agentic AI | No building. Its playbook project maps a business process to an agent workflow: the design half of the role. |
+| 20 | 23 | Indiana Kelley | Orchestration, evaluation and economics at a no-code, conceptual level. |
+| 21 | 25 | IIM Tiruchirappalli | Low-code orchestration with n8n. |
+| 22 | 21 | Vanderbilt (Coursera) | Beginner level; no orchestration framework. |
+| 23 | 19 | Google & Kaggle 5-Day Intensive | Curriculum unreadable; capstone closed. |
+| 24 | 17 | IISc: Agentic AI Coding | About building software with coding agents, not orchestrating agents. |
+| 25 | 22 | Oxford Saïd | Strategy; module titles Not stated. |
+| 26 | 24 | Georgetown SCS | Strategy for managers; module list Not stated. |
+| 27 | 26 | IIM Kozhikode | Product strategy; agents covered conceptually. |
+
+**Outside the ranking:** the excluded JHU Certificate Program in Agentic AI (see Excluded) has case studies on text-to-SQL with human approval and decision-support agents, i.e. orchestration applied to analytics. It would rank around 3–4 here if JHU confirms recordings or session times.
+
+**Reading the two rankings together:** IITM Pravartak and CMU lead for orchestration; Cornell leads for agentic analytics. **BITS Pilani is the only course in the top 3 of both**, which makes it the safest single choice for an agentic-analytics orchestration role. The free route is LangChain Academy + Microsoft, with NVIDIA NCP-AAI as the credential.
+
+---
+
+## What learning agentic AI is worth: outcomes and 3-year ROI (2 Dec 2026)
+
+**Scope:**
+- Compares four paths: the free v2 study plan, the Udacity combo (added 3 Dec 2026), BITS Pilani and IIT Kharagpur, over 36 months from the start of learning.
+- "Worth it" here means **a career shift into an AI/analytics lead role within 3 years**. Money payback comes second.
+- Salary maths uses my own pay, which is kept in a private, git-ignored file. This public section shows only percentages, ROI bands and break-even months.
+- Only cash costs count; learning hours are not costed.
+
+### 1. Outcomes I can expect
+
+| Outcome | Likelihood (3 yrs) | When | Depends on | Proof that unlocks it |
+|---|---|---|---|---|
+| **Upskilling:** build, evaluate and deploy agents on business data | High | Months 2–5 (free plan) | Keeping 8–10 h/week | The KPI diagnostics agent with its scorecard |
+| **Professional:** lead an agentic-analytics pilot or team, or move into an AI/analytics lead role | Medium | Months 15–25 | A sponsor at work, a measurable pilot, the next review cycle | Pilot results (accuracy, € per question, analyst hours saved) plus a credential |
+| **Monetary:** pay growth from that shift | Medium in lead roles, low in IC "AI engineer" roles | Follows the role change | Role level, not the skill alone. My pay is already above the market median for Senior BA (Glassdoor ≈ €70.5k; Levels.fyi €81–90k) and senior AI engineer (≈ €88k). Lead roles pay more: Amsterdam Data Science Manager median ≈ €133k total comp. | The promotion or offer itself |
+| **Personal projects:** a public portfolio (KPI agent, write-ups, demos) | High | From Month 2 | Shipping weekly demos | GitHub repo and demo videos |
+| **Side income: teaching and content** (workshops, talks, newsletter) | Medium | Year 2–3 | 3–5 h/week; employer consent | 2–3 public write-ups with results |
+| **Side income: industry consulting** | Low–medium | Year 3 | Employer consent. Under Art. 7:653a BW Booking can refuse only with an objective reason, and travel or e-commerce clients are the likeliest conflict. | A case study from the pilot. Market day rate ≈ €800–1,800. |
+| **Side income: build and sell apps** | Low | Year 3+ | Distribution and sales skills, not just building | A paying user, not a demo |
+| **Side income: stock-analysis agent** | Low (as income) | Any time, for own use | Selling specific stock recommendations to others likely needs an AFM investment-firm licence (Wft) | Own-use tool only, unless licensed |
+| **Going independent** (later) | Low within 3 yrs | Year 4+ | Clients and reputation; matching my current package needs a day rate in the upper half of the €800–1,800 range | Repeat clients from side consulting |
+
+### 2. Three-year ROI
+
+**Cash costs:**
+
+| Path | Cost | Build-up | Proof ready (month) |
+|---|---|---|---|
+| Free v2 plan | ≈ €300 | Plan's own API estimates ≈ €90, DeepLearning.AI Pro 1 month €27, NVIDIA exam €183 | 5 |
+| Udacity combo | ≈ €874 | 4-month bundle $848 ≈ €774 (VAT Not stated), plus ≈ €100 own API use (assumption) | 5 |
+| Udacity combo, India price | ≈ €295 | 4-month bundle ₹19,836 ≈ €195 (GST Not stated), plus ≈ €100 own API use (assumption). Only if Udacity lets me pay the India price | 5 |
+| BITS Pilani | ≈ €1,338 | €1,112 incl. GST, plus €226 API/AWS (midpoint of BITS's €157–294 estimate) | 9 |
+| IIT Kharagpur | ≈ €2,051 | €2,051 incl. taxes, plus €0 API (see the note on the model below) | 12 |
+
+**Note on the IIT Kharagpur model:** a free ~8B-parameter model was reported by a current student, in a meeting arranged by upGrad sales. It is not stated on the official pages, the upGrad page or the brochure (checked 2 Dec 2026). An 8B model handles RAG and fine-tuning labs, but it is weaker than frontier models at multi-step tool use, so the capstone may still benefit from paid API use.
+
+**Scenarios** (the same for every path; the start date moves with each path's "proof ready" month):
+
+| Scenario | Base-pay uplift | Starts | Side income, year 3 (gross) |
+|---|---|---|---|
+| Conservative | +2% merit premium | proof + 7 months | €0 |
+| Base | +10% promotion or lead role | proof + 12 months | €2,000 (workshops or content) |
+| Optimistic | +25% move to an AI/analytics lead or DS-manager role | proof + 9 months | €10,000 (≈ 4 h/wk × 40 wk × €125/h × 50% utilisation) |
+
+**How the numbers are worked out:**
+- ROI multiple = net extra income over 36 months ÷ cash cost.
+- Net = gross × 0.505. *Assumption:* extra income is taxed at the 49.5% top Box 1 rate; verify the 2027 rate.
+- Break-even = the first month in which cumulative net extra income covers the cost.
+- The euro workings are in the private file. ROI multiples are shown as bands so my salary can't be worked back out of them.
+
+**Results:**
+
+| Path | Conservative | Base | Optimistic |
+|---|---|---|---|
+| Free v2 plan | 3–10× · break-even month 16 | 10–30× · month 18 | >30× · month 15 |
+| Udacity combo | 1–3× · month 23 | 3–10× · month 20 | >30× · month 15 |
+| Udacity combo, India price | 3–10× · month 16 | 10–30× · month 18 | >30× · month 15 |
+| BITS Pilani | 1–3× · month 33 | 3–10× · month 25 | 10–30× · month 20 |
+| IIT Kharagpur | <1× · not within 36 months | 1–3× · month 29 | 3–10× · month 24 |
+
+Every path pays back in the base and optimistic scenarios. The free plan wins on money because it costs least and produces proof soonest. The Udacity combo comes second: it is ready at the same month as the free plan and costs less than half of BITS. At the India price (≈ €295) it ties with the free plan on money, so the choice between them turns on whether expert project reviews are worth the extra hours of structured coursework. If Booking's learning budget covers a paid course, its cash cost drops to €0, and that course's ROI becomes a question of its other benefits only (section 3).
+
+### 3. Non-monetary returns (1 = weak, 5 = strong)
+
+| Return | Free v2 | Udacity | BITS | IIT KGP | Why |
+|---|---|---|---|---|---|
+| Hands-on depth for agents | 4 | 5 | 5 | 4 | Udacity has 11 reviewed projects; BITS has dedicated evaluation and operations modules. IIT KGP spends weeks on fine-tuning and vision. |
+| Fit to agentic analytics | 5 | 4 | 3 | 2 | The free plan is built around the KPI agent. Udacity has database (text-to-SQL) agents and a pricing-analyst project. The other two have no text-to-SQL project. |
+| Credential signal | 3 | 2 | 4 | 5 | NVIDIA cert vs Udacity Nanodegree certificates vs a BITS Pilani Digital certificate (my alma mater) vs an IIT Kharagpur Executive PG certificate |
+| Proof for a lead role | 5 | 4 | 4 | 4 | A measured business-data agent beats generic course projects, unless they're steered to analytics. |
+| Network and mentoring | 1 | 3 | 3 | 4 | Self-study vs project reviews and career coaching vs TAs and mentors vs IIT faculty mentoring plus the executive alumni network |
+| Speed to first result | 5 | 4 | 3 | 2 | Working agent in Week 2, vs first reviewed project in about week 3, vs month 9, vs month 12 |
+| **Total (/30)** | **23** | **22** | **22** | **21** | |
+
+### 4. Recommendation (judged on the career-shift test, then hands-on > credential > lead)
+
+1. **Start the free v2 plan now.** It is the fastest route to proof (month 5), the cheapest, and the best fit for agentic analytics.
+2. **Turn the KPI agent into a pilot at work by month 6–9,** using non-sensitive or approved data and with my manager's backing. That is the single biggest lever for the career shift.
+3. **Take NVIDIA NCP-AAI** at the end of the plan for an industry credential.
+4. **Decide on a paid course at the Week 8 checkpoint.** If what's missing is expert feedback on my work, the Udacity combo is the cheapest paid option (≈ €874, or ≈ €295 at the India price if Udacity allows it). Add a university course only if a formal credential or a network is what's blocking the shift, and ask Booking to fund it first. Choose BITS Pilani for depth and ROI, or IIT Kharagpur if brand and faculty mentoring matter more.
+5. **Side income:** start with teaching or content in year 2, after asking Booking for consent. Consult outside travel and e-commerce in year 3. Keep the stock-analysis agent for my own use. Treat app building and going independent as year-4+ options.
+
+**Sources:**
+- Salaries:
+  - [Glassdoor: Senior Business Analyst, Amsterdam](https://www.glassdoor.com/Salaries/amsterdam-netherlands-senior-business-analyst-salary-SRCH_IL.0,21_IM1112_KO22,45.htm)
+  - [Levels.fyi: Senior Business Analyst, Amsterdam](https://www.levels.fyi/t/business-analyst/levels/senior/locations/amsterdam-nld)
+  - [Amsterdam Data Academy: Data and AI salaries 2026](https://insights.amsterdamdataacademy.com/data-ai-salaries/)
+  - [Levels.fyi: Data Science Manager, Amsterdam](https://www.levels.fyi/en-gb/t/data-science-manager/locations/amsterdam-nld)
+  - [Levels.fyi: Booking.com Data Science Manager](https://www.levels.fyi/companies/bookingcom/salaries/data-science-manager/locations/greater-amsterdam-area)
+- Consulting day rates:
+  - [SearchX: best-paying AI jobs NL](https://searchxrecruitment.com/en/clients/list-of-best-paying-ai-jobs-in-netherlands/)
+  - [Crux Digits: AI consulting NL](https://cruxdigits.nl/ai-consulting-netherlands/)
+- Side-activity law: [KvK: prohibition on sideline activities only with a good reason](https://kvk.nl/en/rules-and-laws/prohibition-on-sideline-activities-only-with-a-good-reason)
+- Investment advice: [AFM register of investment firms](https://www.afm.nl/en/sector/registers/vergunningenregisters/beleggingsondernemingen)
+- IIT Kharagpur model check: [official page](https://online.iitkgp.ac.in/executive-post-graduate-in-generative-ai-and-agentic-ai) and [upGrad brochure](https://cdn.upgrad.com/UpGrad/temp/8b33c8fb-ffec-42fa-8a37-d5bf9c80cdce/IIT_Kharagpur+(4).pdf)
+- Course fees: the course profiles below.
 
 ---
 
@@ -264,7 +429,46 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Not stated.
 15. **Certificate:** Certificate of Completion; not academic credit (independent review). Master's credit: Not stated officially.
 
-### 9. DeepLearning.AI: Agentic AI (Andrew Ng)
+### 9. Udacity combo: Agentic AI + Agentic AI Engineer with LangChain and LangGraph + AI Engineering with Claude
+
+*Ranked as one entry: three Nanodegrees taken together on one 4-month Udacity bundle. All facts were read on 3 Dec 2026 from each programme page's embedded data: [nd900](https://www.udacity.com/course/agentic-ai--nd900), [nd901](https://www.udacity.com/course/agentic-ai-engineer-with-langchain-and-langgraph--nd901) and [nd7426](https://www.udacity.com/course/ai-engineering-with-claude--nd7426). Suggested order: nd900 → nd901 → nd7426. nd7426 lists "Agentic AI" as a prerequisite.*
+
+1. **Course, provider, instructors:** Udacity, which shows "part of Accenture" on its pages.
+   - nd900 Agentic AI: 5 instructors, incl. Brian Cruz (Head of AI Engineering) and Henrique Santana (Principal ML Engineer, Dell Technologies).
+   - nd901: Henrique Santana, Gerald Parker, Christopher Agostino, Joshua Bernhard.
+   - nd7426: Valerie Scarlata, Abdellah Iraamane, Sufian Kaki Aslam, Gordon Dri, Henrique Santana. Titles: Not stated.
+2. **Credibility:** Udacity Nanodegree certificates (non-university). Trustpilot-style ratings shown on the pages: nd900 4.8 (582 reviews), nd901 4.7 (21), nd7426 5.0 (1 review; new programme). Udacity's outcome survey claim (96% positive) is the provider's own. Independent reviews: [mltut review of nd900](https://www.mltut.com/udacity-agentic-ai-nanodegree-review/) (practitioner blog).
+3. **Level, track, tools:** Intermediate builder track. Tools:
+   - nd900: OpenAI SDK, Pydantic, ChromaDB, Tavily, SQLAlchemy/SQLite, MCP.
+   - nd901: LangChain, LangGraph.
+   - nd7426: Claude API, Claude Agent SDK, Claude Code and Skills, MCP servers and clients, deterministic hooks.
+4. **Recency:** Updated 29 Nov 2026 (nd900), 11 Nov 2026 (nd901), 26 Nov 2026 (nd7426). Self-paced; no start date.
+5. **Fee:** One subscription covers all three: 4-month bundle $212/month (≈ €193), so $848 ≈ €774 in total. The monthly plan is $249 (≈ €227); a single programme bought outright is $999 (≈ €912). Prices are shown in USD; VAT and EUR pricing: Not stated. Discounts are common, so check the checkout price.
+   - **India price (user's screenshot, 3 Dec 2026):** 4-month bundle ₹4,959/month, so ₹19,836 ≈ €195 in total; monthly ₹5,950 (shown as 15% off ₹6,999) ≈ €58; one programme bought outright ₹33,999.15 ≈ €334. Whether GST is included: Not stated (with 18% GST on top, the bundle would be ≈ €230). Whether a buyer living in the Netherlands can pay the India price (Indian billing address or card): Not stated; check Udacity's terms before buying.
+6. **Extra costs:** Own LLM API use (OpenAI for nd900; Claude for nd7426), estimated ≈ €100 for the combo [assumption, not a provider figure]. GPU/API credits included: Not stated.
+7. **Refund policy:** Not read in this run.
+8. **Curriculum:**
+   - **nd900 (53 h):** prompting for reasoning and planning; agentic workflow patterns (chaining, routing, parallelisation, evaluator-optimiser, orchestrator-workers); building agents (tools, structured outputs, state, memory, web search, **database agents / text-to-SQL**, agentic RAG, agent evaluation); multi-agent systems (architecture, orchestration, routing, shared state, multi-agent RAG).
+   - **nd901 (26 h):** LangChain fundamentals; LangGraph state and memory; external tools and database agents; RAG; **human-in-the-loop and observability**; reliability and evaluation; long-term memory and multi-agent architectures in LangGraph.
+   - **nd7426 (38 h):** harness engineering with the Claude Agent SDK and Claude Code (model selection, stop_reason-driven loops, context strategy, Skills); MCP in action (building servers and clients, custom tools, MCP governance with an audited agent loop); agent evaluation and observability (structured outputs, evals); bounded autonomy and guardrails (multi-agent orchestration, deterministic compliance hooks).
+
+   Coverage: ☑ tool use · ☑ memory · ☑ multi-agent · ☑ evaluation · ◐ deployment (no dedicated module; observability and guardrails are covered).
+9. **Projects (11, reviewed by industry professionals):**
+   - nd900: AgentsVille multi-agent trip planner; agentic workflow for project management; UdaPlay research agent; Beaver's Choice multi-agent sales system.
+   - nd901: report-building agent; Energy Advisor agent (RAG, live APIs, human-in-the-loop); advanced multi-agent system.
+   - nd7426: four production agent systems on the Claude Agent SDK; **PriceScout, an MCP-powered pricing analyst agent**; agent evaluation and observability; an enterprise multi-agent code-review orchestrator.
+10. **Schedule fit:** Fully self-paced, no live sessions. **PASS**.
+11. **Time commitment:** 117 hours in total (53 + 26 + 38), about 7 h/week over the 4-month bundle. Weekly hours are derived, not stated by Udacity.
+12. **Access:** Lasts while the subscription is active.
+13. **Prerequisites and admission:** Open enrolment. Stated prerequisites: basic prompting, basic Python, OpenAI API, API fluency, Azure basics (nd900); LLMs and intermediate Python (nd901); Agentic AI, GenAI fluency, basic Python and basic TypeScript (nd7426).
+14. **Support:** Project reviews by industry professionals; career coaching and interview prep listed in the subscription.
+15. **Certificate:** One Udacity Nanodegree certificate per programme. Master's credit: none stated.
+
+**Udacity programmes left out of the combo:**
+- [Agentic AI for Financial Services](https://www.udacity.com/course/agentic-ai-for-financial-services--nd902) (nd902, 65 h) and [Microsoft Agentic AI](https://www.udacity.com/course/microsoft-agentic-ai--nd904) (nd904, 56 h) reuse the nd900 curriculum, with finance examples or Azure/Semantic Kernel.
+- [Generative AI](https://www.udacity.com/course/generative-ai--nd608) (nd608, 56 h) centres on fine-tuning and multimodal AI, both out of scope.
+
+### 10. DeepLearning.AI: Agentic AI (Andrew Ng)
 
 1. **Course, provider, instructors:** "Agentic AI", DeepLearning.AI. Instructor: Andrew Ng (founder of DeepLearning.AI, co-founder of Coursera). [Official](https://www.deeplearning.ai/courses/agentic-ai/)
 2. **Credibility:** Provider certificate. Independent: one [2026 review](https://hermes-agent.ai/blog/deeplearning-ai-agentic-ai-review) praises the sequencing, but says some autograders check only shallow properties and that the testimonials shown come from other courses.
@@ -282,7 +486,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** [DeepLearning.AI community forum](https://community.deeplearning.ai/). [Official](https://www.deeplearning.ai/courses/agentic-ai/)
 15. **Certificate:** Certificate of completion (Pro). Master's credit: Not stated. [Official](https://www.deeplearning.ai/courses/agentic-ai/)
 
-### 10. IBM on Coursera: IBM RAG and Agentic AI Professional Certificate
+### 11. IBM on Coursera: IBM RAG and Agentic AI Professional Certificate
 
 1. **Course, provider, instructors:** IBM Professional Certificate on Coursera. Instructors are the IBM Skills Network Team, Wojciech "Victor" Fulmyk and Ricky Shi (14 instructors in total; backgrounds Not stated). [Official](https://www.coursera.org/professional-certificates/ibm-rag-and-agentic-ai)
 2. **Credibility:** IBM-branded Professional Certificate. Coursera learner ratings (platform reviews, not IBM's own claim): 4.6 from 1,196 reviews; 126,187 enrolled. [Coursera](https://www.coursera.org/professional-certificates/ibm-rag-and-agentic-ai)
@@ -300,7 +504,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Coursera course forums. TAs: Not stated.
 15. **Certificate:** IBM Professional Certificate (shareable). College credit: "not available at this time", though eligible degree programmes may recognise it. [Official](https://www.coursera.org/professional-certificates/ibm-rag-and-agentic-ai)
 
-### 11. NVIDIA: NVIDIA-Certified Professional: Agentic AI (NCP-AAI)
+### 12. NVIDIA: NVIDIA-Certified Professional: Agentic AI (NCP-AAI)
 
 *This is a certification exam, not a taught course. It is listed because goal 2 is a recognised credential. NVIDIA's optional prep courses are shown under fields 6 and 9.*
 
@@ -320,7 +524,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Not stated.
 15. **Certificate:** Digital badge and optional certificate. Master's credit: Not stated. [Official](https://www.nvidia.com/en-eu/learn/certification/agentic-ai-professional/)
 
-### 12. Analytics Vidhya: Building & Evaluating Agentic AI Systems (AI Accelerator)
+### 13. Analytics Vidhya: Building & Evaluating Agentic AI Systems (AI Accelerator)
 
 1. **Course, provider, instructors:** Analytics Vidhya, an Indian data science education company. Instructors: Arun Prakash Asokan (Global Director of AI and Data Science at a Fortune 100 pharma company) and Bhaskarjit Sarmah (Head of AI Research at Domyn; formerly BlackRock). [Official](https://www.analyticsvidhya.com/ai-accelerator-program/building-and-evaluating-agentic-ai-systems-cohort-2/)
 2. **Credibility:** Provider certificate. The page shows a 4.7 rating, a provider-displayed figure. Independent reviews: none found in this run.
@@ -338,7 +542,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Discussion forum and weekly office hours. [Official](https://www.analyticsvidhya.com/ai-accelerator-program/building-and-evaluating-agentic-ai-systems-cohort-2/)
 15. **Certificate:** Certificate of Achievement. Master's credit: Not stated. [Official](https://www.analyticsvidhya.com/ai-accelerator-program/building-and-evaluating-agentic-ai-systems-cohort-2/)
 
-### 13. IBM on Coursera: Building AI Agents and Agentic Workflows Specialization
+### 14. IBM on Coursera: Building AI Agents and Agentic Workflows Specialization
 
 1. **Course, provider, instructors:** IBM Specialization. Instructors: Wojciech "Victor" Fulmyk, Faranak Heidari, Kunal Makwana (7 in total; backgrounds Not stated). [Official](https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows)
 2. **Credibility:** Coursera learner ratings: 4.6 from 328 reviews; 49,823 enrolled. [Coursera](https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows)
@@ -346,7 +550,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 4. **Recency:** Last updated: Not stated. A session opened 28 Nov 2026, and the most recent review shown is dated 6 Jul 2026. [Official](https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows)
 5. **Fee:** Included in Coursera Plus or the specialisation subscription; NL price Not stated. Not free to take, but financial aid is available. Employer invoicing: Not stated. [Official](https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows)
 6. **Extra costs:** Cloud labs are included "at no extra cost". [Official](https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows)
-7. **Refund policy:** Coursera Terms, as in course 10. [Coursera Terms](https://www.coursera.org/about/terms)
+7. **Refund policy:** Coursera Terms, as in course 11. [Coursera Terms](https://www.coursera.org/about/terms)
 8. **Curriculum:** (1) Fundamentals of Building AI Agents (11 h); (2) Agentic AI with LangChain and LangGraph (11 h); (3) Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI (14 h). Coverage: ☑ tool use · ☑ memory · ☑ multi-agent · ☐ evaluation (Not stated) · ☐ deployment (Not stated). [Official](https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows)
 9. **Projects:** Labs including reflection and reflexion agents, ReAct, DocChat (a multi-agent RAG system), a CrewAI planner and an AG2 healthcare chatbot. [Official](https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows)
 10. **Schedule fit:** Self-paced with no live sessions. **PASS**. [Official](https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows)
@@ -356,7 +560,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Coursera forums. TAs: Not stated.
 15. **Certificate:** Specialization certificate. College credit: not available. [Official](https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows)
 
-### 14. LangChain Academy (free courses) + LangChain Certified Agent Engineer (LCAE)
+### 15. LangChain Academy (free courses) + LangChain Certified Agent Engineer (LCAE)
 
 1. **Course, provider, instructors:** LangChain Academy, LangChain Inc. The anchor course is "Introduction to LangGraph – Python". Instructors: Not stated. [Official](https://academy.langchain.com/courses/intro-to-langgraph)
 2. **Credibility:** Taught by the framework's own company. LCAE is described as "the first industry certification covering the entire agent development lifecycle", which is the provider's own claim. Independent reviews: none found in this run. [Official](https://academy.langchain.com/)
@@ -374,7 +578,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Community and meetups, plus [support.langchain.com](https://support.langchain.com/). [Official](https://academy.langchain.com/)
 15. **Certificate:** LCAE certification (paid exam). Course certificates: Not stated. Master's credit: Not stated.
 
-### 15. Hugging Face: AI Agents Course — Free
+### 16. Hugging Face: AI Agents Course — Free
 
 1. **Course, provider, instructors:** "AI Agents Course", Hugging Face. Maintained by Ben Burtenshaw and Sergio Paniego (backgrounds Not stated), with contributors including Thomas Simonini and Aymeric Roucher. [Official](https://huggingface.co/learn/agents-course)
 2. **Credibility:** Free provider certificate. Independent: an [Aug 2026 review](https://selfmadesuccess.com/hugging-face-ai-agents-course-review/) calls it worthwhile for people with basic technical skills who want to build something practical, but notes the certificate is not commonly a hiring requirement.
@@ -392,7 +596,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Discord (#agents-course-questions, study groups) and GitHub issues. [Official](https://huggingface.co/learn/agents-course)
 15. **Certificate:** A fundamentals certificate (Unit 1) and a certificate of completion (Unit 1, the assignment and the final challenge). Master's credit: Not stated. [Official](https://huggingface.co/learn/agents-course)
 
-### 16. IISc Bengaluru: Agentic AI Coding: From Specification to Deployment
+### 17. IISc Bengaluru: Agentic AI Coding: From Specification to Deployment
 
 1. **Course, provider, instructors:** CCE-CDC short-term course from the Centre for Continuing Education, Indian Institute of Science. Instructor: Deepak Subramani, Associate Professor, Computational and Data Sciences, IISc (PhD, MIT). [Official](https://cce.iisc.ac.in/courses/agentic-al-coding-from-specification-to-deployment/)
 2. **Credibility:** Approved by the IISc CCE Committee. Independent reviews: none found in this run. [Official](https://cce.iisc.ac.in/courses/agentic-al-coding-from-specification-to-deployment/)
@@ -410,7 +614,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** CCE office contacts only. [Official](https://cce.iisc.ac.in/courses/agentic-al-coding-from-specification-to-deployment/)
 15. **Certificate:** Course completion certificate; the page header also mentions an "Online IISc Grading Certificate". Master's credit: Not stated. [Official](https://cce.iisc.ac.in/courses/agentic-al-coding-from-specification-to-deployment/)
 
-### 17. IITM Pravartak: Professional Certificate Programme in Agentic AI and Applications
+### 18. IITM Pravartak: Professional Certificate Programme in Agentic AI and Applications
 
 1. **Course, provider, instructors:** IITM Pravartak, delivered by Emeritus. The curriculum is taught by "domain experts" (names Not stated). Programme Director: Prof. Madhusudhanan Baskaran. [Official](https://iitmpravartak.emeritus.org/professional-certificate-programme-in-agentic-ai-and-applications)
 2. **Credibility:** IITM Pravartak certificate plus IBM certificates. Independent: no reviews found. A past participant's LinkedIn post describes an 8-month programme, which conflicts with the page's 5 months + 6 weeks ([LinkedIn](https://sg.linkedin.com/in/vijayshc)).
@@ -428,7 +632,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Mentorship breakout rooms and career preparation modules. [Official](https://iitmpravartak.emeritus.org/professional-certificate-programme-in-agentic-ai-and-applications)
 15. **Certificate:** IITM Pravartak certificate, an optional specialisation certificate, and IBM certificates in AI agent building, GenAI for business and responsible AI. Master's credit: Not stated. [Official](https://iitmpravartak.emeritus.org/professional-certificate-programme-in-agentic-ai-and-applications)
 
-### 18. Google & Kaggle: 5-Day AI Agents Intensive (self-paced) — Free
+### 19. Google & Kaggle: 5-Day AI Agents Intensive (self-paced) — Free
 
 *The Kaggle course page renders with JavaScript and returned only its title, so most facts below come from Google's own blog.*
 
@@ -448,7 +652,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Kaggle Discord (during the live run). Current support: Not stated.
 15. **Certificate:** The Kaggle badge and certificate were tied to the live-run capstone. Whether self-paced learners can still earn one: Not stated. Master's credit: none stated.
 
-### 19. Microsoft: AI Agents for Beginners — Free
+### 20. Microsoft: AI Agents for Beginners — Free
 
 1. **Course, provider, instructors:** "AI Agents for Beginners", Microsoft (GitHub repo, 18 lessons). Instructors: Not stated. [Official](https://github.com/microsoft/ai-agents-for-beginners)
 2. **Credibility:** 81.1k GitHub stars (popularity, not a review). Independent reviews: none found. [Official](https://github.com/microsoft/ai-agents-for-beginners)
@@ -466,7 +670,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Microsoft Foundry Discord and GitHub issues. [Official](https://github.com/microsoft/ai-agents-for-beginners)
 15. **Certificate:** Not stated (none).
 
-### 20. Vanderbilt University on Coursera: AI Agent Developer Specialization
+### 21. Vanderbilt University on Coursera: AI Agent Developer Specialization
 
 1. **Course, provider, instructors:** Vanderbilt University. Instructor: Dr. Jules White (Coursera "Top Instructor"; 1.36M learners). [Official](https://www.coursera.org/specializations/ai-agents)
 2. **Credibility:** University specialisation certificate. Coursera learner ratings: 4.8 from 10,749 reviews; 54,122 enrolled. [Coursera](https://www.coursera.org/specializations/ai-agents)
@@ -474,7 +678,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 4. **Recency:** Last updated: Not stated. A session opened 28 Nov 2026; the newest reviews shown date from Aug 2025. [Official](https://www.coursera.org/specializations/ai-agents)
 5. **Fee:** Coursera Plus or subscription; NL price Not stated. Financial aid is available. [Official](https://www.coursera.org/specializations/ai-agents)
 6. **Extra costs:** Not stated. The courses use the OpenAI API and ChatGPT, but whether you pay for them is Not stated.
-7. **Refund policy:** Coursera Terms, as in course 10. [Coursera Terms](https://www.coursera.org/about/terms)
+7. **Refund policy:** Coursera Terms, as in course 11. [Coursera Terms](https://www.coursera.org/about/terms)
 8. **Curriculum:** AI Agents with Python and GenAI (11 h); Agentic AI Architecture in Python (7 h); OpenAI GPTs (7 h); Prompt Engineering for ChatGPT (19 h); ChatGPT Advanced Data Analysis (11 h); Trustworthy GenAI (9 h). Coverage: ☑ tool use · ☑ memory · ☑ multi-agent · ◐ evaluation · ◐ deployment (generic). [Official](https://www.coursera.org/specializations/ai-agents)
 9. **Projects:** Applied project building functional agents for workflows and document analysis. [Official](https://www.coursera.org/specializations/ai-agents)
 10. **Schedule fit:** Self-paced. **PASS**. [Official](https://www.coursera.org/specializations/ai-agents)
@@ -484,7 +688,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Coursera forums.
 15. **Certificate:** Specialization certificate; no university credit, though some universities may accept it. [Official](https://www.coursera.org/specializations/ai-agents)
 
-### 21. University of Oxford (Saïd Business School): Oxford Generative and Agentic AI Programme
+### 22. University of Oxford (Saïd Business School): Oxford Generative and Agentic AI Programme
 
 *The official page blocks automated fetching (HTTP 403), and the brochure PDF could not be converted to text. Facts come from the search engine's copy of these official pages.*
 
@@ -504,7 +708,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Tutor support. [Brochure, via search index](https://www.sbs.ox.ac.uk/sites/default/files/2026-04/GAI%20Brochure_Approved_Accessible_April2026.pdf)
 15. **Certificate:** Certificate from Oxford Saïd (exact type Not stated). Master's credit: Not stated.
 
-### 22. Indiana University Kelley School of Business: Agentic AI Strategies and Applications
+### 23. Indiana University Kelley School of Business: Agentic AI Strategies and Applications
 
 1. **Course, provider, instructors:** Kelley Executive Education; the site is operated by Bisk Education. Instructors: Dr. Sagar Samtani (Associate Professor; founding Executive Director of Kelley's Data Science and AI Lab; NSF CAREER award) and Dr. Jingjing Zhang (Davis Professor of Business Analytics). [Official](https://learn.kelley.iu.edu/ai-agents-and-agentic-strategy-certificate); [terms](https://learn.kelley.iu.edu/terms-of-use)
 2. **Credibility:** University certificate of completion with a digital badge. Independent reviews: none found. [Official](https://learn.kelley.iu.edu/ai-agents-and-agentic-strategy-certificate)
@@ -522,7 +726,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Phone line and an information form. Community: Not stated. [Official](https://learn.kelley.iu.edu/ai-agents-and-agentic-strategy-certificate)
 15. **Certificate:** Certificate of Completion plus badge; non-credit, per the page's comparison table. [Official](https://learn.kelley.iu.edu/ai-agents-and-agentic-strategy-certificate)
 
-### 23. Georgetown University SCS: Certificate in Agentic AI Solutions for Managers
+### 24. Georgetown University SCS: Certificate in Agentic AI Solutions for Managers
 
 1. **Course, provider, instructors:** Georgetown School of Continuing Studies, course XTCT-903-301. Lead faculty: Dr. Daniel Spar (background Not stated). [Official](https://scs.georgetown.edu/programs/558/certificate-in-agentic-ai-solutions-for-managers/)
 2. **Credibility:** Noncredit professional certificate worth 3.2 CEUs. Independent reviews: none found. [Official](https://scs.georgetown.edu/programs/558/certificate-in-agentic-ai-solutions-for-managers/)
@@ -540,7 +744,7 @@ The ranking now also weighs how close each course is to **agentic analytics**: a
 14. **Support:** Admissions and student accounts contacts. Community: Not stated. [Official](https://scs.georgetown.edu/programs/558/certificate-in-agentic-ai-solutions-for-managers/)
 15. **Certificate:** Noncredit professional certificate, 3.2 CEUs; no Master's credit (noncredit). [Official](https://scs.georgetown.edu/programs/558/certificate-in-agentic-ai-solutions-for-managers/)
 
-### 24. IIM Tiruchirappalli: Executive Certificate in Generative AI for Management Leaders
+### 25. IIM Tiruchirappalli: Executive Certificate in Generative AI for Management Leaders
 
 All facts are from [the official page](https://iimtrichy.learnai.in/) unless another link is given.
 
@@ -560,7 +764,7 @@ All facts are from [the official page](https://iimtrichy.learnai.in/) unless ano
 14. **Support:** Programme management, technical help, guidance on assignments and the capstone, and peer networking. No placements. [Official](https://iimtrichy.learnai.in/)
 15. **Certificate:** Certificate of Completion from IIM Tiruchirappalli. Master's credit: Not stated. [Official](https://iimtrichy.learnai.in/)
 
-### 25. IIM Kozhikode: Executive Programme in Product Innovation with AI & Agentic AI
+### 26. IIM Kozhikode: Executive Programme in Product Innovation with AI & Agentic AI
 
 *The page was long, so the fetch tool returned verbatim text for the first part only. Facts from its summary of the rest are marked [summary].*
 
@@ -580,7 +784,7 @@ All facts are from [the official page](https://iimtrichy.learnai.in/) unless ano
 14. **Support:** Not stated.
 15. **Certificate:** IIM Kozhikode certificate (shareable digital [summary]). A 70% score is needed [summary]. Alumni status and Master's credit: Not stated. [Official](https://iimkozhikode.emeritus.org/iimk-ep-in-product-innovation-with-ai-and-agentic-ai)
 
-### 26. MIT Sloan School of Management: Implementing Agentic AI: Building Your Organizational Playbook
+### 27. MIT Sloan School of Management: Implementing Agentic AI: Building Your Organizational Playbook
 
 *Much of this page came from the fetch tool's summary of the page rather than its verbatim text; those facts are marked [summary].*
 
@@ -731,10 +935,11 @@ All facts are from [the official page](https://iimtrichy.learnai.in/) unless ano
 
 Each item below was re-checked against the file:
 
-- **Requirement 1 (fully online):** All 26 listed courses are online. IIT Kharagpur's on-campus award ceremony is optional (certificates are couriered to those who cannot attend). The IITM Pravartak campus visits are optional and open only to people who have completed the programme. No listed course requires in-person attendance.
+- **Requirement 1 (fully online):** All 27 listed courses (the Udacity combo counts as one) are online. IIT Kharagpur's on-campus award ceremony is optional (certificates are couriered to those who cannot attend). The IITM Pravartak campus visits are optional and open only to people who have completed the programme. No listed course requires in-person attendance.
 - **Requirement 2 (schedule):** Every listed course has a PASS verdict. Where a course has live times, they are given in CET and CEST. Courses without times are either self-paced, recorded with attendance not required, or weekend-only. Kelley is marked borderline because it starts at 17:00 during clock-change weeks. CMU's live sessions start at exactly 17:00, but they are recorded and attendance is not stated as required.
-- **Requirement 3 (provider and region):** India: BITS Pilani, IIT Kharagpur, IIT Delhi, IIT Madras/IITM Pravartak, IISc, IIM Tiruchirappalli, IIM Kozhikode, Analytics Vidhya. US: Carnegie Mellon, MIT Sloan, Cornell, JHU, Stanford, DeepLearning.AI, IBM, NVIDIA, LangChain, Microsoft, Google, Vanderbilt, Kelley, Georgetown, and Hugging Face (US/France). UK: Oxford. None is outside the core regions.
+- **Requirement 3 (provider and region):** India: BITS Pilani, IIT Kharagpur, IIT Delhi, IIT Madras/IITM Pravartak, IISc, IIM Tiruchirappalli, IIM Kozhikode, Analytics Vidhya. US: Carnegie Mellon, MIT Sloan, Cornell, JHU, Stanford, DeepLearning.AI, IBM, NVIDIA, LangChain, Microsoft, Google, Vanderbilt, Kelley, Georgetown, Udacity, and Hugging Face (US/France). UK: Oxford. None is outside the core regions.
 - **Requirement 4 (≤12 h/week):** The highest stated load is IITM Pravartak RAG Engineering at 10–12 h/week. Where no estimate exists, the field says "Not stated" (DeepLearning.AI, Stanford, LangChain, Kaggle, Microsoft, IISc, Georgetown).
 - **Recency:** Each listed course shows an update or cohort within 12 months. For the three Coursera programmes, recency rests on a session open from 28 Nov 2026, because no update date is given.
+- **Udacity combo (added 3 Dec 2026):** self-paced, so PASS on schedule; about 7 h/week (derived from 117 total hours over 4 months); all three programmes updated in Nov 2026. Ranked 9 in the main ranking and 4 in the orchestration ranking.
 - **Top 5:** All five are hands-on builder programmes (BITS Pilani, Cornell, IIT Delhi, IITM Pravartak, Carnegie Mellon). Re-ranked on 1 Dec 2026 from your CV; IIT Kharagpur moved from 2 to 6.
 - **Fees:** Every paid course shows EUR plus extra costs, or "Not stated" (Carnegie Mellon's fee is Not stated because it did not render). The summary table matches the detailed sections.
