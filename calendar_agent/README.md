@@ -120,8 +120,12 @@ Requires Python 3.10+.
 cd calendar_agent
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-export ANTHROPIC_API_KEY=sk-ant-...      # from console.anthropic.com
 ```
+
+Claude access: either set an API key from
+[console.anthropic.com](https://console.anthropic.com) with
+`export ANTHROPIC_API_KEY=<your key>`, or leave it unset to use your Claude Code
+login.
 
 ### Google OAuth setup (one time)
 
