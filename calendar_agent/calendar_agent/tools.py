@@ -48,10 +48,27 @@ def build_tools(session: Session) -> list:
     async def get_calendar(args):
         return await _run(session.load_calendar, int(args.get("days", 7)))
 
-    @tool("scan_gmail", "Read-only search of recent Gmail for invitations and deadlines.",
+    @tool("scan_gmail",
+          "Read-only. Lists recent emails whose SUBJECT contains an invitation/appointment/deadline word "
+          "(English or Dutch), or that have a calendar attachment. It does not see every email: use "
+          "search_gmail to find something specific.",
           _obj({"days": {"type": "integer", "minimum": 1, "maximum": 60}}, []))
     async def scan_gmail(args):
         return await _run(session.scan_gmail, int(args.get("days", 14)))
+
+    @tool("search_gmail",
+          "Read-only Gmail search with Gmail's own search syntax, over all mail (any age, any language). "
+          "Examples: a company name, 'thuisbatterij OR installatie', 'from:example.nl newer_than:6m'. "
+          "Returns up to 10 emails with id, sender, date, subject and a short snippet.",
+          _obj({"query": {"type": "string"}}, ["query"]))
+    async def search_gmail(args):
+        return await _run(session.search_gmail, args["query"])
+
+    @tool("read_email", "Read-only. The text of one email (by id from scan_gmail or search_gmail), "
+          "to find details such as a date, time or address that the snippet doesn't show.",
+          _obj({"message_id": {"type": "string"}}, ["message_id"]))
+    async def read_email(args):
+        return await _run(session.read_email, args["message_id"])
 
     @tool("add_item",
           "Add a new item (event or deadline) from chat or Gmail. Returns an error listing missing "
@@ -111,7 +128,7 @@ def build_tools(session: Session) -> list:
     async def apply_changes(args):
         return await _run(session.apply, list(args["change_ids"]))
 
-    return [get_calendar, scan_gmail, add_item, set_categories, set_override,
+    return [get_calendar, scan_gmail, search_gmail, read_email, add_item, set_categories, set_override,
             travel_needed, record_travel_time, check_conflicts, apply_changes]
 
 
