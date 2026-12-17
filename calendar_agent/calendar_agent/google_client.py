@@ -11,6 +11,9 @@ Safety rules live here, at the lowest level, so no prompt can get around them:
 
 from __future__ import annotations
 
+import base64
+import html as html_lib
+import re
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -155,17 +158,53 @@ class CalendarClient:
         return created["id"]
 
 
-class GmailClient:
-    """Read-only search for invitations and deadlines."""
+# Words that mark an invitation, appointment or deadline, in English and Dutch.
+# Matched against the subject; .ics attachments are always included.
+SCAN_KEYWORDS = [
+    # English
+    "invitation", "invite", "appointment", "deadline", "due", '"submit by"', "reminder",
+    "confirmation", "booking", "scheduled",
+    # Dutch
+    "uitnodiging", "afspraak", "afspraakbevestiging", "herinnering", "bevestiging",
+    "uiterlijk", "inleveren", "deadline", "installatie", "levering", "bezorging", "planning",
+]
 
-    QUERY = ('newer_than:{days}d -in:sent -in:chats '
-             '(filename:ics OR subject:(invitation OR invite OR deadline OR due OR "submit by" OR reminder))')
+
+def build_scan_query(days: int, keywords: list[str] = SCAN_KEYWORDS) -> str:
+    words = " OR ".join(dict.fromkeys(keywords))  # keep order, drop duplicates
+    return f"newer_than:{days}d -in:sent -in:chats (filename:ics OR subject:({words}))"
+
+
+def message_text(payload: dict, max_chars: int = 4000) -> str:
+    """Plain text of an email body: the text/plain part, or text/html with tags removed."""
+    plain, html = [], []
+
+    def walk(part: dict) -> None:
+        data = part.get("body", {}).get("data")
+        if data:
+            text = base64.urlsafe_b64decode(data + "=" * (-len(data) % 4)).decode("utf-8", "replace")
+            (plain if part.get("mimeType") == "text/plain" else html if part.get("mimeType") == "text/html" else []).append(text)
+        for sub in part.get("parts", []):
+            walk(sub)
+
+    walk(payload)
+    if plain:
+        text = "\n".join(plain)
+    else:
+        text = re.sub(r"<(script|style).*?</\1>", " ", "\n".join(html), flags=re.S | re.I)
+        text = html_lib.unescape(re.sub(r"<[^>]+>", " ", text))
+    text = re.sub(r"[ \t]+", " ", re.sub(r"\n\s*\n+", "\n\n", text)).strip()
+    return text[:max_chars] + (" …[truncated]" if len(text) > max_chars else "")
+
+
+class GmailClient:
+    """Read-only access to Gmail: a keyword scan, a free search, and reading one message."""
 
     def __init__(self, creds: Credentials):
         self.api = build("gmail", "v1", credentials=creds, cache_discovery=False)
 
-    def scan(self, days: int = 14, limit: int = 20) -> list[dict]:
-        resp = self.api.users().messages().list(userId="me", q=self.QUERY.format(days=days), maxResults=limit).execute()
+    def _summaries(self, query: str, limit: int) -> list[dict]:
+        resp = self.api.users().messages().list(userId="me", q=query, maxResults=limit).execute()
         found = []
         for ref in resp.get("messages", []):
             msg = self.api.users().messages().get(
@@ -175,3 +214,18 @@ class GmailClient:
             found.append({"id": ref["id"], "from": headers.get("From", ""), "date": headers.get("Date", ""),
                           "subject": headers.get("Subject", ""), "snippet": msg.get("snippet", "")})
         return found
+
+    def scan(self, days: int = 14, limit: int = 30) -> list[dict]:
+        """Recent emails whose subject looks like an invitation or deadline (English or Dutch)."""
+        return self._summaries(build_scan_query(days), limit)
+
+    def search(self, query: str, limit: int = 10) -> list[dict]:
+        """Any Gmail search, e.g. a company name or 'from:example.nl newer_than:6m'."""
+        return self._summaries(f"{query} -in:chats", limit)
+
+    def read(self, message_id: str, max_chars: int = 4000) -> dict:
+        msg = self.api.users().messages().get(userId="me", id=message_id, format="full").execute()
+        payload = msg.get("payload", {})
+        headers = {h["name"]: h["value"] for h in payload.get("headers", [])}
+        return {"id": message_id, "from": headers.get("From", ""), "date": headers.get("Date", ""),
+                "subject": headers.get("Subject", ""), "body": message_text(payload, max_chars)}

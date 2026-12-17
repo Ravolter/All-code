@@ -30,6 +30,20 @@ agent> Gym overlaps Team planning (09:00-10:00, work, has attendees). Work wins 
 | Daily cap | No day holds more than `daily_cap_hours` of scheduled items. |
 | Deadline prep | Every deadline has a prep block ("Prep: …" or `#prep`) in the days before it. |
 
+## Reading Gmail
+
+The agent has three read-only Gmail tools:
+
+- **`scan_gmail`** lists recent emails whose subject contains an invitation,
+  appointment or deadline word, in **English or Dutch** ("uitnodiging",
+  "afspraak", "uiterlijk" …), or that have a calendar attachment. It's a quick
+  sweep, not a full search.
+- **`search_gmail`** runs any Gmail search, such as "find my home battery
+  installation". Many confirmation emails have subjects like "It's happening in
+  a week!" that no keyword list catches.
+- **`read_email`** opens one email to find the date, time and address, which a
+  preview snippet rarely shows.
+
 ## How it fixes conflicts
 
 Priority, highest first:
@@ -169,7 +183,7 @@ guess. A typical dry run costs about $0.20; a travel lookup about $0.06.
 ## Tests
 
 ```bash
-python -m pytest                                    # 63 unit tests, no network
+python -m pytest                                    # 72 unit tests, no network
 RUN_LIVE=1 python -m pytest tests/test_travel_live.py -s   # real travel-time lookup
 ```
 

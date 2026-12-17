@@ -13,6 +13,7 @@ import argparse
 import asyncio
 import json
 import re
+import readline  # noqa: F401  (gives the chat prompt arrow keys and history)
 import sys
 from datetime import datetime
 
