@@ -1,3 +1,18 @@
 
 # Private ROI inputs (salary) - never commit
 agentic_ai_courses_agent/private/
+
+# calendar_agent: secrets, personal config and calendar/email data - never commit
+calendar_agent/.venv/
+calendar_agent/credentials.json
+calendar_agent/client_secret*.json
+calendar_agent/token.json
+calendar_agent/config.json
+calendar_agent/data/
+calendar_agent/**/__pycache__/
+calendar_agent/.pytest_cache/
+*.pyc
+.env
+
+# macOS folder metadata
+.DS_Store

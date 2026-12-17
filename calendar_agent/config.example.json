@@ -1,0 +1,13 @@
+{
+  "day_start": "08:00",
+  "day_end": "21:00",
+  "daily_cap_hours": 9.0,
+  "min_break_minutes": 10,
+  "default_travel_minutes": 30,
+  "travel_margin_minutes": 10,
+  "prep_minutes": 60,
+  "prep_window_days": 3,
+  "search_days": 7,
+  "timezone": "Europe/Amsterdam",
+  "calendar_id": "primary"
+}
